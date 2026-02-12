@@ -1,0 +1,485 @@
+{
+  "category": "GHOST",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/wild-hunt",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "wild-hunt",
+    "name": "Wild Hunt",
+    "aliases": [
+      {
+        "name": "Wilde Jagd",
+        "language": "German",
+        "region": "Germany",
+        "meaning": "Wild Hunt"
+      },
+      {
+        "name": "Oskorei",
+        "language": "Norwegian",
+        "region": "Norway",
+        "meaning": "Frightening ride"
+      },
+      {
+        "name": "Åsgårdsreien",
+        "language": "Norwegian",
+        "region": "Norway",
+        "meaning": "Asgard's ride"
+      },
+      {
+        "name": "Herlathing",
+        "language": "Old English",
+        "region": "England",
+        "meaning": "Herla's assembly"
+      },
+      {
+        "name": "Chasse Fantastique",
+        "language": "French",
+        "region": "France",
+        "meaning": "Fantastic/Phantom Hunt"
+      },
+      {
+        "name": "Cŵn Annwn",
+        "language": "Welsh",
+        "region": "Wales",
+        "meaning": "Hounds of Annwn (Otherworld)"
+      },
+      {
+        "name": "Gabriel's Hounds",
+        "language": "English",
+        "region": "England",
+        "meaning": "Christianized version"
+      }
+    ],
+    "category": "GHOST",
+    "subcategory": "Spectral Procession/Entity",
+    "tags": [
+      "ghost",
+      "spirit",
+      "european",
+      "germanic",
+      "celtic",
+      "norse",
+      "procession",
+      "omen",
+      "death-omen",
+      "supernatural-hunt",
+      "folklore"
+    ],
+    "status": "traditional_folklore",
+    "description": {
+      "summary": "A ghostly or supernatural hunting party that rides through the sky or forest across European folklore. Led by various mythological or historical figures depending on region, seeing the Wild Hunt is an omen of war, disaster, or death.",
+      "full": "The Wild Hunt is one of the most widespread supernatural phenomena in European folklore, appearing in Germanic, Celtic, and Scandinavian traditions. It consists of a spectral group of hunters riding through the night sky or across the land, accompanied by ghostly hounds, supernatural horses, and often accompanied by thunder, storms, and supernatural weather. The leader varies by region and time period: in Norse/Germanic tradition, Odin (Wodan) leads the hunt; in British folklore, it may be led by King Arthur, Herne the Hunter, or local legendary figures; in Christianized versions, the Devil himself leads. The Wild Hunt typically rides during winter nights, especially between Christmas and Epiphany, and during stormy weather. Witnessing the Hunt is considered extremely dangerous—seeing it portends death, war, plague, or disaster. Those who encounter it risk being swept up into the procession, cursed, or killed. The phenomenon represents the chaotic, dangerous forces of nature and the supernatural, and may be hunting souls, supernatural prey, or simply riding through mortal lands. The Wild Hunt has influenced countless works of fantasy literature and remains one of the most iconic images of European folklore."
+    },
+    "etymology": {
+      "origin": "Germanic 'Wilde Jagd' (Wild Hunt), with equivalents across European languages",
+      "meaning": "Wild/Furious Hunt - supernatural hunting party ranging through the night",
+      "variations": "Names vary by region, often referencing the leader or the otherworldly nature of the hunt"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "GHOST",
+      "type": "Spectral Procession",
+      "subtype": "Supernatural Hunt",
+      "variant": "Pan-European"
+    },
+    "related_phenomena": [
+      {
+        "id": "nightmarchers",
+        "name": "Night Marchers",
+        "relationship": "similar",
+        "description": "Hawaiian spectral procession of warriors"
+      },
+      {
+        "id": "ghosts",
+        "name": "Ghosts",
+        "relationship": "category",
+        "description": "Broader category of spirit beings"
+      },
+      {
+        "id": "phantom-ships",
+        "name": "Phantom Ships",
+        "relationship": "related",
+        "description": "Similar spectral procession phenomena at sea"
+      }
+    ]
+  },
+
+  "characteristics": {
+    "physical": {
+      "appearance": "Varies by regional tradition",
+      "features": [
+        {
+          "feature": "Spectral riders",
+          "description": "Ghostly hunters on horseback, often larger than life",
+          "frequency": "always"
+        },
+        {
+          "feature": "Ghostly hounds",
+          "description": "Supernatural hunting dogs, often white with red ears, or black",
+          "frequency": "always"
+        },
+        {
+          "feature": "Leader",
+          "description": "Varies by region - Odin, King Arthur, Herne, Devil, local legendary figures",
+          "frequency": "common"
+        },
+        {
+          "feature": "Supernatural weather",
+          "description": "Thunder, lightning, storms, wind accompanying the hunt",
+          "frequency": "common"
+        },
+        {
+          "feature": "Torches or fire",
+          "description": "Sometimes described with torches, burning eyes, or flames",
+          "frequency": "occasional"
+        },
+        {
+          "feature": "Horns",
+          "description": "Hunting horns sounding",
+          "frequency": "common"
+        }
+      ],
+      "morphology": "Spectral hunting party varying in size from a few riders to vast hosts, riding through sky or forest with hounds"
+    },
+    "abilities": [
+      {
+        "ability": "Sky riding",
+        "description": "Rides through the air, across the sky",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Death omen",
+        "description": "Seeing the Wild Hunt portends death, war, disaster",
+        "frequency": "always",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Abduction",
+        "description": "Can sweep bystanders into the hunt or abduct them to otherworld",
+        "frequency": "occasional",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Cursing",
+        "description": "Those who interfere or disrespect the hunt may be cursed",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Soul hunting",
+        "description": "May be hunting for souls of the damned or recently deceased",
+        "frequency": "varies",
+        "evidence_level": "folklore"
+      }
+    ],
+    "behavior": {
+      "activity_period": "night",
+      "timing": "Winter nights, especially Christmas to Epiphany (Yule season); stormy weather",
+      "disposition": "dangerous",
+      "purpose": "Varies - hunting souls, riding between worlds, supernatural procession",
+      "habitat_preference": [
+        "sky",
+        "forests",
+        "wild places",
+        "ancient roads",
+        "storm clouds"
+      ],
+      "patterns": [
+        "Rides during winter nights",
+        "Associated with storms and thunder",
+        "Follows ancient paths or rides through sky",
+        "Accompanied by supernatural sounds (horns, hounds, thunder)",
+        "Appears during times of transition (Yule, between years)",
+        "May chase supernatural prey or human souls"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Widespread across Europe with regional variations - Germanic, Scandinavian, Celtic, French, British traditions",
+      "continents": ["Europe"],
+      "countries": [
+        "Germany",
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "England",
+        "Scotland",
+        "Wales",
+        "Ireland",
+        "France",
+        "Netherlands",
+        "Austria",
+        "Switzerland"
+      ],
+      "regions": [
+        "Scandinavia",
+        "Germanic regions",
+        "British Isles",
+        "Northern France",
+        "Alpine regions"
+      ]
+    },
+    "regional_variations": [
+      {
+        "region": "Scandinavia/Norse",
+        "leader": "Odin/Wodan",
+        "characteristics": "Associated with Yule, einherjar (fallen warriors), Valkyries"
+      },
+      {
+        "region": "England",
+        "leader": "Herne the Hunter, King Arthur, local figures",
+        "characteristics": "Windsor Forest connection, stag-horned leader"
+      },
+      {
+        "region": "Wales",
+        "leader": "Gwyn ap Nudd, Arawn",
+        "characteristics": "Cŵn Annwn (Hounds of Annwn), connection to otherworld"
+      },
+      {
+        "region": "Germany",
+        "leader": "Wodan, later Devil",
+        "characteristics": "Wilde Jagd, heavily Christianized versions"
+      },
+      {
+        "region": "France",
+        "leader": "Various local figures",
+        "characteristics": "Chasse Fantastique, Hellequin"
+      }
+    ],
+    "temporal": {
+      "first_recorded": {
+        "date": "Medieval period",
+        "circa": true,
+        "source": "Medieval chronicles and folklore, though likely much older oral tradition"
+      },
+      "peak_tradition_period": "Medieval through 19th century",
+      "christianization": "Pagan leaders (Odin) replaced by Christian figures (Devil, damned souls)"
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Ancient Germanic and Celtic traditions involving Odin's supernatural hunt, processions of the dead, and otherworldly riders. Likely pre-Christian in origin.",
+      "earliest_accounts": "References in medieval chronicles (11th-12th centuries), though oral traditions clearly much older",
+      "folklore_connections": "Connected to Norse mythology (Odin's Wild Hunt), Celtic otherworld journeys, and widespread European beliefs about spectral processions"
+    },
+    "timeline": [
+      {
+        "date": "Pre-Christian",
+        "event": "Pagan origins",
+        "significance": "Odin/Wodan's Hunt in Norse/Germanic tradition, Celtic otherworld riders",
+        "source": "Inferred from later folklore and mythology"
+      },
+      {
+        "date": "11th-12th century",
+        "event": "First written accounts",
+        "significance": "Medieval chroniclers document the phenomenon",
+        "source": "Ordericus Vitalis, other medieval writers"
+      },
+      {
+        "date": "Medieval period",
+        "event": "Christianization",
+        "significance": "Pagan Odin replaced by Devil or damned souls; hunt becomes punishment",
+        "source": "Medieval Christian texts"
+      },
+      {
+        "date": "16th-17th century",
+        "event": "Witch trial connections",
+        "significance": "Wild Hunt sometimes associated with witches' gatherings",
+        "source": "Witch trial records"
+      },
+      {
+        "date": "19th century",
+        "event": "Romantic revival",
+        "significance": "Folklore collectors document regional variations; literary interest",
+        "source": "Grimm Brothers and other folklorists"
+      },
+      {
+        "date": "20th-21st century",
+        "event": "Fantasy literature",
+        "significance": "Wild Hunt becomes staple of fantasy literature and games",
+        "source": "Modern popular culture"
+      }
+    ],
+    "modern_era": "The Wild Hunt survives primarily in literature, fantasy media, and as cultural symbol. Occasional modern folklore reports, but primarily influences fantasy fiction, games, and neopagan traditions."
+  },
+
+  "leaders": [
+    {
+      "name": "Odin/Wodan",
+      "tradition": "Norse/Germanic",
+      "description": "Chief god of Norse pantheon, leader of the original Wild Hunt with his Valkyries and einherjar",
+      "time_period": "Pagan/pre-Christian"
+    },
+    {
+      "name": "Herne the Hunter",
+      "tradition": "English",
+      "description": "Horned spectral hunter of Windsor Forest, possibly historical figure",
+      "time_period": "Medieval-modern"
+    },
+    {
+      "name": "King Arthur",
+      "tradition": "British",
+      "description": "Legendary king leading ghostly hunt in some traditions",
+      "time_period": "Medieval-modern"
+    },
+    {
+      "name": "Gwyn ap Nudd",
+      "tradition": "Welsh",
+      "description": "King of the Otherworld/Annwn, leads the Cŵn Annwn",
+      "time_period": "Celtic/Welsh tradition"
+    },
+    {
+      "name": "The Devil",
+      "tradition": "Christianized versions",
+      "description": "Christian demonization of the pagan hunt",
+      "time_period": "Medieval-modern (Christian)"
+    },
+    {
+      "name": "Local legendary figures",
+      "tradition": "Various regional",
+      "description": "Cursed hunters, damned nobles, local folk heroes",
+      "time_period": "Varies by region"
+    }
+  ],
+
+  "dangers": [
+    {
+      "danger": "Death omen",
+      "description": "Seeing the Wild Hunt means impending death, war, plague, or disaster",
+      "severity": "high"
+    },
+    {
+      "danger": "Abduction",
+      "description": "Bystanders may be swept up into the hunt, unable to escape",
+      "severity": "critical"
+    },
+    {
+      "danger": "Curse",
+      "description": "Interfering with or mocking the hunt brings curse or death",
+      "severity": "high"
+    },
+    {
+      "danger": "Madness",
+      "description": "Witnessing the hunt may cause madness or terror",
+      "severity": "medium"
+    }
+  ],
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Norse/Germanic Odin's Hunt traditions",
+        "Celtic otherworld processions",
+        "British spectral hunt stories",
+        "Winter solstice/Yule traditions"
+      ],
+      "beliefs": "Represents chaos, death, the otherworld breaking into mortal realm. Associated with times of transition and winter darkness."
+    },
+    "indigenous": {
+      "cultures": [
+        "Germanic peoples",
+        "Scandinavian peoples",
+        "Celtic peoples (Welsh, Irish, Scottish)",
+        "Various European cultures"
+      ],
+      "significance": "European cultural tradition reflecting pre-Christian beliefs merged with Christian demonization",
+      "sensitivity_note": "European cultural tradition - represents cultural memory of pre-Christian spiritual beliefs"
+    },
+    "popular_culture": {
+      "literature": [
+        "The Witcher series by Andrzej Sapkowski",
+        "American Gods by Neil Gaiman",
+        "The Dresden Files by Jim Butcher",
+        "Countless fantasy novels",
+        "Sir Gawain and the Green Knight (medieval)"
+      ],
+      "film_tv": [
+        "Supernatural (TV series)",
+        "Sleepy Hollow (various adaptations)",
+        "The Witcher (Netflix series)"
+      ],
+      "games": [
+        "The Witcher video game series",
+        "Dungeons & Dragons references",
+        "World of Warcraft",
+        "Various fantasy RPGs"
+      ],
+      "music": [
+        "Referenced in folk metal and pagan metal",
+        "Classical compositions inspired by legend"
+      ]
+    }
+  },
+
+  "research": {
+    "researchers": [
+      {
+        "name": "Jacob and Wilhelm Grimm",
+        "field": "Folklore collection",
+        "contribution": "Documented German Wild Hunt traditions",
+        "period": "19th century"
+      },
+      {
+        "name": "Hilda Roderick Ellis Davidson",
+        "field": "Folklore and mythology",
+        "contribution": "Studied Germanic mythology and Wild Hunt traditions",
+        "period": "20th century"
+      },
+      {
+        "name": "Ronald Hutton",
+        "field": "History and folklore",
+        "contribution": "Modern scholarship on pagan traditions and folklore",
+        "period": "20th-21st century"
+      }
+    ],
+    "academic_focus": "Studied in folklore, mythology, medieval history, and religious studies. Focus on transformation from pagan to Christian traditions and comparative European folklore."
+  },
+
+  "sources": [
+    {
+      "id": "grimm-1835",
+      "type": "book",
+      "title": "Deutsche Mythologie (Teutonic Mythology)",
+      "authors": ["Jacob Grimm"],
+      "date": "1835"
+    },
+    {
+      "id": "davidson-1964",
+      "type": "book",
+      "title": "Gods and Myths of Northern Europe",
+      "authors": ["H.R. Ellis Davidson"],
+      "publication": "Penguin",
+      "date": "1964"
+    },
+    {
+      "id": "hutton-1991",
+      "type": "book",
+      "title": "The Pagan Religions of the Ancient British Isles",
+      "authors": ["Ronald Hutton"],
+      "publication": "Blackwell",
+      "date": "1991"
+    }
+  ]
+}
