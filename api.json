@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/wild-hunt",
     "maintainers": [
       {
@@ -16,111 +16,359 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "wild-hunt",
     "name": "Wild Hunt",
-    "aliases": [],
-    "category": "|_BROADER_SPIRIT_CATEGORY_|",
-    "subcategory": "Supernatural Hunt",
+    "aliases": [
+      { "name": "Wilde Jagd", "language": "German", "region": "Germany" },
+      { "name": "Wütendes Heer", "language": "German", "region": "Germany", "meaning": "Furious Host" },
+      { "name": "Oskoreia", "language": "Norwegian", "region": "Norway", "meaning": "Often interpreted as 'Asgard Ride'" },
+      { "name": "Mesnée d'Hellequin", "language": "Old French", "region": "Northern France" },
+      { "name": "Herlaþing", "language": "Old English", "region": "England", "meaning": "Herla's Assembly / Host" },
+      { "name": "Estantigua", "language": "Spanish", "region": "Iberian Peninsula" },
+      { "name": "Santa Compaña", "language": "Galician", "region": "Galicia, Spain" },
+      { "name": "Cŵn Annwn", "language": "Welsh", "region": "Wales", "meaning": "Hounds of Annwn — the Welsh hellhound counterpart" }
+    ],
+    "category": "MYTHOLOGICAL_CREATURE",
+    "subcategory": "Ghostly nocturnal hunting host",
     "tags": [
       "folklore",
-      "mythology"
+      "germanic",
+      "celtic",
+      "european",
+      "ghost-host",
+      "spectral-hunt",
+      "death-omen",
+      "winter"
     ],
-    "status": "documented",
+    "status": "historical",
     "description": {
-      "summary": "The **Wild Hunt** is one of the most widespread and enduring supernatural phenomena in European folklore.",
-      "full": "The **Wild Hunt** is one of the most widespread and enduring supernatural phenomena in European folklore. It consists of a ghostly or supernatural hunting party that rides through the night sky or across wild lands, led by a mythological or legendary figure, accompanied by spectral hounds and riders, and heralded by thunder, storms, and supernatural weather. The hunt appears across Germanic, Scandinavian, Celtic, and broader European traditions, with regional variations in the leader's identity and specific characteristics. The leader may be:"
+      "summary": "A widespread northern and central European folk motif of a spectral troop of hunters, hounds, and horses tearing through the night sky or wild lands, led by a mythological or legendary figure and often regarded as an omen of war, plague, or death.",
+      "full": "The Wild Hunt is a recurring motif of European folklore in which a spectral or supernatural hunting party — riders, hounds, and sometimes the recently dead or unbaptised souls — passes overhead at night, often accompanied by storm winds, thunder, and the cries of dogs. The motif is best attested in Germanic and Scandinavian areas under names such as Wilde Jagd, Wütendes Heer, and Oskoreia, but cognate traditions appear across France (the Mesnée d'Hellequin), England (Herla's host, the Cŵn Annwn in Wales), and Iberia (the Estantigua and Galician Santa Compaña). The leader varies regionally and across time: Germanic and Scandinavian sources often place Wodan/Odin at the head; medieval English sources name King Herla and, later, Herne the Hunter; female leaders include Holda, Perchta, Diana, and Frau Holle; King Arthur appears in some British versions. The earliest detailed description in writing is in the Peterborough Chronicle entry for the year 1127, which describes black, monstrous huntsmen riding through the deer park of Peterborough Abbey for nine weeks. The Wild Hunt was systematised as an academic concept by Jacob Grimm in his Deutsche Mythologie (1835), and has since been studied at length by scholars including Otto Höfler, Carlo Ginzburg, the French medievalist Lecouteux, and Ronald Hutton, who connect it to ancient warrior-band cults, ecstatic-seeress traditions, and the night-flying witches of the early-modern witch trials."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "The English term 'Wild Hunt' is a calque of the German 'Wilde Jagd', popularised in academic use by Jacob Grimm's Deutsche Mythologie (1835).",
+      "meaning": "'Wild' in the sense of untamed and supernatural; 'Hunt' / 'Jagd' / 'Heer' (host, army) referring to the spectral company of riders and hounds.",
+      "first_use": "1835 in Grimm's Deutsche Mythologie as a unified scholarly term; earlier vernacular forms (Wilde Jagd, Mesnée d'Hellequin, Herlaþing) attested for centuries before."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "|_BROADER_SPIRIT_CATEGORY_|",
-      "type": "Supernatural Hunt",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "MYTHOLOGICAL_CREATURE",
+      "type": "Spectral host",
+      "subtype": "Ghostly nocturnal hunting party",
+      "variant": "Pan-European, with strongest Germanic / Scandinavian / Celtic forms"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "cwn-annwn", "name": "Cŵn Annwn", "relationship": "regional_variant", "description": "Welsh spectral hounds of Annwn, often included in the wider Wild Hunt complex" },
+      { "id": "santa-compana", "name": "Santa Compaña", "relationship": "regional_variant", "description": "Galician procession of the dead" },
+      { "id": "perchta", "name": "Perchta", "relationship": "related", "description": "Alpine female figure who in some traditions leads the Hunt" },
+      { "id": "frau-holda", "name": "Frau Holda / Holle", "relationship": "related", "description": "Germanic figure sometimes given as Hunt-leader" },
+      { "id": "herne-the-hunter", "name": "Herne the Hunter", "relationship": "related", "description": "Windsor Forest spectral huntsman drawn into the Wild Hunt complex" },
+      { "id": "benandanti", "name": "Benandanti", "relationship": "related", "description": "Friulian 'good walkers' studied by Carlo Ginzburg, whose night-flights connect to Wild Hunt mythology" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["dark or shadowy riders", "black hounds", "occasional pale/white horses"],
+      "features": [
+        { "feature": "Spectral riders", "description": "A troop of supernatural horsemen, often described as gigantic, black, or shadow-like", "frequency": "always" },
+        { "feature": "Hounds", "description": "Accompanied by spectral dogs whose baying announces the Hunt", "frequency": "always" },
+        { "feature": "Stormwind / thunder", "description": "Heralded by violent winds, storms, or sudden thunder; in some traditions identified with the storm itself", "frequency": "common" },
+        { "feature": "Named leader", "description": "A regionally-specific leader figure (Wodan, Holda, Perchta, Herla, Herne, Diana, Arthur) at the head of the host", "frequency": "common" },
+        { "feature": "The dead", "description": "In many regional forms (Mesnée d'Hellequin, Santa Compaña), the host is composed of the recently dead, unbaptised souls, or sinners", "frequency": "common" }
+      ],
+      "morphology": "A moving, airborne or near-ground troop rather than a single creature; occasionally seen close to the ground, often heard but not seen."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Aerial / airborne movement", "description": "The Hunt typically rides through the sky or at treetop level", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Storm-summoning", "description": "Associated with sudden storms, gales, or thunder", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Death-omen", "description": "Witnessing or being caught by the Hunt is widely held to portend war, plague, or the witness's own death", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Abduction / sweeping up of mortals", "description": "Mortals foolish enough to mock or imitate the Hunt are sometimes carried off; pious or quiet witnesses may be spared", "frequency": "occasional", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "pack",
+      "habitat_preference": [
+        "open sky over forests and moors",
+        "old roads and trackways",
+        "wild uplands and woodland",
+        "winter landscapes"
+      ],
+      "diet": "Not applicable (spectral)",
+      "patterns": [
+        "Most active in winter, especially the Twelve Days of Christmas / Yule period",
+        "Particularly associated with stormy nights",
+        "Travels along recognised routes; locally named 'Hunt paths' exist in German and Scandinavian folklore",
+        "Witnesses are advised to lie face-down or shelter behind a wheel-rut to avoid being carried off"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "The Wild Hunt motif spans most of northern, central, and parts of southern Europe, with distinct regional families in Germanic-speaking lands, Scandinavia, the British Isles, France, and Iberia.",
+      "continents": ["Europe"],
+      "countries": [
+        "Germany",
+        "Austria",
+        "Switzerland",
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Iceland",
+        "United Kingdom",
+        "Ireland",
+        "France",
+        "Belgium",
+        "Netherlands",
+        "Spain",
+        "Portugal",
+        "Italy",
+        "Czech Republic",
+        "Poland"
+      ],
+      "regions": [
+        "Alps",
+        "Black Forest",
+        "Harz Mountains",
+        "Scandinavian highlands",
+        "Friuli (Benandanti tradition)",
+        "Welsh borderlands",
+        "Galicia",
+        "Brittany"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Peterborough Abbey deer park",
+        "location": {
+          "description": "Peterborough Abbey",
+          "country": "United Kingdom",
+          "region": "Peterborough, England"
+        },
+        "peak_period": "1127",
+        "notes": "Setting of the Peterborough Chronicle's famous 1127 Wild Hunt account"
+      },
+      {
+        "name": "Harz Mountains",
+        "location": {
+          "description": "Harz Mountains",
+          "country": "Germany",
+          "region": "Lower Saxony / Saxony-Anhalt"
+        },
+        "peak_period": "Medieval to modern",
+        "notes": "Strongly associated with Wodan-led Wilde Jagd traditions and the 'Hunt paths'"
+      },
+      {
+        "name": "Friuli",
+        "location": {
+          "description": "Friuli region",
+          "country": "Italy",
+          "region": "Friuli-Venezia Giulia"
+        },
+        "peak_period": "16th–17th centuries",
+        "notes": "Carlo Ginzburg's Benandanti material, where night-flight and the procession of the dead overlap with the Wild Hunt complex"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "1127",
+        "circa": false,
+        "source": "Peterborough Chronicle entry for 1127, describing spectral huntsmen at Peterborough Abbey"
+      },
+      "peak_activity_periods": [
+        { "period": "12th–17th centuries", "description": "Widespread vernacular and chronicle attestations across Germanic, Romance, and Celtic Europe" },
+        { "period": "1835–present", "description": "Scholarly era — systematised by Grimm and developed by Höfler, Ginzburg, Lecouteux, and Hutton" }
+      ],
+      "seasonal_patterns": "The Hunt is overwhelmingly a winter and storm-night phenomenon, especially associated with the Twelve Days of Christmas, the Rauhnächte, and Walpurgis Night."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Pre-Christian Germanic, Celtic, and broader Indo-European mythology, fused over the medieval period with Christian imagery of the damned dead and processions of souls.",
+      "earliest_accounts": "The 1127 entry in the Peterborough Chronicle is the earliest extended written description in English; Walter Map's De nugis curialium (late 12th century) records the related British legend of King Herla.",
+      "folklore_connections": "Connected to ancestor-procession traditions, to ecstatic warrior-band cults, to the early-modern witches' Sabbath, and to seasonal masking rituals such as the Alpine Krampus and Perchten runs."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1127", "event": "The Peterborough Chronicle records 'huntsmen black, huge, and hideous' riding for nine weeks through Peterborough Abbey's deer park", "significance": "Earliest detailed written account of a Wild Hunt in English-language sources", "source": "Peterborough Chronicle (Anglo-Saxon Chronicle, E manuscript)" },
+      { "date": "1190", "event": "Walter Map's De nugis curialium gives the legend of King Herla and his eternally riding host", "significance": "Anchors the English/French 'Herlaþing'/'Mesnée d'Hellequin' line", "source": "Walter Map, De nugis curialium" },
+      { "date": "1835", "event": "Jacob Grimm publishes Deutsche Mythologie, systematising the 'Wilde Jagd' as a single scholarly category", "significance": "Foundational academic treatment", "source": "Grimm, J. (1835), Deutsche Mythologie" },
+      { "date": "1934", "event": "Otto Höfler's Kultische Geheimbünde der Germanen interprets the Wild Hunt as a vestige of warrior-band cults of Wodan", "significance": "Major (and now controversial) early-20th-century scholarly framing", "source": "Höfler, O. (1934)" },
+      { "date": "1966", "event": "Carlo Ginzburg's I benandanti documents Friulian night-flight beliefs that converge with Wild Hunt motifs", "significance": "Reframes the Hunt within the long history of European ecstatic religion and witch trials", "source": "Ginzburg, C. (1966)" },
+      { "date": "1989", "event": "Carlo Ginzburg's Storia notturna (Ecstasies) develops the connection between Wild Hunt, processions of the dead, and witches' Sabbath across Europe", "significance": "Major comparative-history synthesis", "source": "Ginzburg, C. (1989)" },
+      { "date": "1999", "event": "Lecouteux's comparative work on phantom armies of the night collects and analyses Wild Hunt material across medieval Europe", "significance": "Standard modern reference work on the motif", "source": "Lecouteux (1999/2011)" }
+    ],
+    "modern_era": "The Wild Hunt remains a productive academic topic in folklore and religious studies, and a recurring image in contemporary fantasy literature, video games, and metal music. Reconstructionist Heathen and Pagan communities observe seasonal Wild Hunt rites, especially during Yule and the Rauhnächte."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "1127", "latest": "present" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "wild-hunt-peterborough-1127",
+        "name": "Peterborough Abbey Wild Hunt (1127)",
+        "date": { "value": "1127-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Peterborough Abbey and deer park",
+          "country": "United Kingdom",
+          "region": "Peterborough, England"
+        },
+        "witnesses": { "types": ["Monks of Peterborough Abbey (per the chronicle)"], "credibility_factors": ["Recorded in a contemporary monastic chronicle"] },
+        "description": "The Peterborough Chronicle describes huge, black, hideous huntsmen with monstrous hounds riding through the abbey's deer park night after night for nine weeks following the appointment of an unpopular abbot. Many monks are recorded as having witnessed the host.",
+        "credibility": { "rating": "low", "factors": ["Medieval chronicle account, written within a clerical-political frame", "Earliest detailed description of a Wild Hunt in English"], "notes": "Foundational text for English-language Wild Hunt scholarship." },
+        "sources": ["Peterborough Chronicle", "Wikipedia, 'Wild Hunt'"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "wild-hunt-evidence-peterborough-chronicle",
+        "type": "medieval chronicle",
+        "name": "Peterborough Chronicle (1127 entry)",
+        "date": "1127",
+        "description": "Monastic chronicle entry describing a spectral hunt at Peterborough Abbey for nine weeks following the appointment of Abbot Henry of Poitou.",
+        "status": "unverified",
+        "analysis": "Treated as the earliest extended literary attestation of the Wild Hunt motif in English; analysed at length by folklorists.",
+        "source": "Peterborough Chronicle"
+      },
+      {
+        "id": "wild-hunt-evidence-grimm",
+        "type": "scholarly work",
+        "name": "Grimm, Deutsche Mythologie (1835)",
+        "date": "1835",
+        "description": "Jacob Grimm's foundational systematisation of the 'Wilde Jagd' across Germanic folklore.",
+        "status": "unverified",
+        "analysis": "Established the academic framework still used (and criticised) today.",
+        "source": "Grimm, J. (1835)"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Procession of the dead",
+        "description": "The Hunt is the visible passage of the souls of the dead, the unbaptised, or the unshriven through the world of the living, often led by a god or hero.",
+        "proponents": ["Folk traditions across Germanic, Romance, and Celtic Europe", "Lecouteux"],
+        "evidence_cited": ["Witnesses recognising recently-dead community members in the host", "Convergence with Galician Santa Compaña and similar processions"]
+      },
+      {
+        "name": "Ride of a god (Wodan / Odin)",
+        "description": "The Hunt is led by Wodan/Odin, gathering the slain and riding the storm.",
+        "proponents": ["Germanic folk tradition", "Otto Höfler (with reservations now applied to his thesis)"],
+        "evidence_cited": ["Repeated identification of the leader as Wodan in German and Scandinavian sources", "Storm imagery of Odin as 'the god of the wind'"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Cultural memory of warrior-band rites",
+        "description": "The Hunt is a folkloric afterimage of pre-Christian masked, ecstatic warrior-band rites; living masked processions (Krampus, Perchten) preserve a thinned echo.",
+        "proponents": ["Otto Höfler", "Later refinements by Ronald Hutton and Lecouteux"],
+        "evidence_cited": ["Continuity of masked Alpine winter processions", "Cross-cultural association with seasonal liminal nights"]
+      },
+      {
+        "name": "Convergent meteorological folklore",
+        "description": "Sky-borne Hunt imagery is folkloric explanation for nocturnal storms, low-flying flocks of geese or swans, and stags or hounds disturbed by winter weather.",
+        "proponents": ["General folklorist consensus"],
+        "evidence_cited": ["Strong association of the Hunt with stormy winter nights", "Acoustic confusability of large flying flocks with hounds at night"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Composite literary motif",
+        "description": "There is no single 'Wild Hunt' phenomenon; rather, folklorists from Grimm onward have braided together regionally distinct motifs (Wodan's hunt, Herla's host, the procession of the dead, the Mesnée d'Hellequin) into one academic category.",
+        "proponents": ["Ronald Hutton"],
+        "evidence_cited": ["Substantial regional variation in leader, character, and meaning", "Limited evidence for a single pre-Christian source rite"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Germanic Wilde Jagd / Wütendes Heer (Wodan, Holda, Perchta, Frau Gauden)",
+        "Scandinavian Oskoreia / Åsgårdsreia",
+        "English Herla's host and Herne the Hunter",
+        "French Mesnée d'Hellequin",
+        "Welsh Cŵn Annwn",
+        "Galician Santa Compaña",
+        "Iberian Estantigua",
+        "Friulian Benandanti night-rides"
+      ],
+      "stories": [
+        "Peterborough Chronicle 1127 account",
+        "Walter Map's tale of King Herla",
+        "Alpine winter processions of the Perchten and Krampus connected to the Hunt",
+        "Sir Walter Scott's 'Wild Huntsman' poem"
+      ],
+      "beliefs": "Across regions: the Hunt is a force of the otherworld passing through the world of the living, dangerous to the imprudent and an omen of war, plague, or personal death. Many traditions prescribe lying down, hiding behind a wheel-rut, or remaining indoors during the Twelve Nights to avoid being carried off."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "Der wilde Jäger ('The Wild Huntsman') — Gottfried August Bürger (1786)",
+        "Sir Walter Scott — translation/adaptation of Bürger as 'The Wild Huntsman'",
+        "The Witcher series — Andrzej Sapkowski (1990s onward)",
+        "Phantom Armies of the Night — Lecouteux (English ed. 2011)",
+        "Deutsche Mythologie — Jacob Grimm (1835)"
+      ],
+      "film_tv": [
+        "The Witcher (Netflix, 2019–) — major Wild Hunt arc adapted from Sapkowski"
+      ],
+      "games": [
+        "The Witcher 3: Wild Hunt (CD Projekt RED, 2015)",
+        "Various tabletop RPGs (Pathfinder, D&D regional supplements)"
+      ],
+      "music": [
+        "Wagner — Romantic-era Wild Hunt imagery",
+        "Numerous folk metal and pagan-folk ensembles (Faun, Heilung, Eluveitie) draw on Wild Hunt imagery"
+      ],
+      "other": [
+        "Alpine Krampus and Perchten runs reinterpreted as living echoes of the Hunt",
+        "Modern Heathen and Pagan Yule rites"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Jacob Grimm", "affiliation": "Philologist; University of Göttingen / Berlin", "contribution": "Systematised the Wild Hunt as 'Wilde Jagd' in Deutsche Mythologie (1835)", "period": "1835" },
+      { "name": "Otto Höfler", "affiliation": "University of Vienna", "contribution": "Interpreted the Hunt as a vestige of Germanic warrior-band cults of Wodan (1934)", "period": "1930s–1970s" },
+      { "name": "Carlo Ginzburg", "affiliation": "UCLA / Scuola Normale Superiore di Pisa", "contribution": "Documented Friulian Benandanti and connected Wild Hunt to the witches' Sabbath complex", "period": "1966–present" },
+      { "name": "Lecouteux", "affiliation": "Sorbonne / Paris-Sorbonne University", "contribution": "Comparative study of Wild Hunt traditions across medieval Europe", "period": "1980s–present" },
+      { "name": "Ronald Hutton", "affiliation": "University of Bristol", "contribution": "Critical reassessment of the Wild Hunt's place in pagan-survival narratives", "period": "1990s–present" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Continued comparative folklore work on regional Wild Hunt variants, on its overlap with witch-trial mythology, and on its reception in modern popular and Pagan culture."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-wild-hunt", "type": "website", "title": "Wild Hunt — Wikipedia", "url": "https://en.wikipedia.org/wiki/Wild_Hunt", "accessed": "2026-05-07" },
+    { "id": "grimm-1835", "type": "book", "title": "Deutsche Mythologie", "authors": ["Jacob Grimm"], "publication": "Dieterich, Göttingen", "date": "1835" },
+    { "id": "lecouteux-2011", "type": "book", "title": "Phantom Armies of the Night: The Wild Hunt and the Ghostly Processions of the Undead", "authors": ["Lecouteux"], "publication": "Inner Traditions", "date": "2011", "isbn": "978-1594774362" },
+    { "id": "ginzburg-1966", "type": "book", "title": "I benandanti: Stregoneria e culti agrari tra Cinquecento e Seicento", "authors": ["Carlo Ginzburg"], "publication": "Einaudi", "date": "1966" },
+    { "id": "ginzburg-1989", "type": "book", "title": "Storia notturna: Una decifrazione del sabba", "authors": ["Carlo Ginzburg"], "publication": "Einaudi", "date": "1989" },
+    { "id": "peterborough-chronicle", "type": "archive", "title": "Peterborough Chronicle (Anglo-Saxon Chronicle, MS E), entry for 1127", "date": "c. 1127" },
+    { "id": "walter-map-de-nugis", "type": "book", "title": "De nugis curialium (Courtiers' Trifles)", "authors": ["Walter Map"], "date": "c. 1180–1193" }
+  ]
 }

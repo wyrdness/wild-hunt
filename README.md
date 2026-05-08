@@ -1,447 +1,210 @@
 # Wild Hunt
 
-> *"When the wind howls and the hounds bay, wise folk stay indoors."*
+> A widespread northern and central European folk motif of a spectral troop of hunters, hounds, and horses tearing through the night sky or wild lands, led by a mythological or legendary figure and often regarded as an omen of war, plague, or death.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Status](https://img.shields.io/badge/status-traditional_folklore-brightgreen)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-historical-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `wild-hunt` |
-| **Category** | GHOST / ENTITY_SPIRIT |
-| **Classification** | Spectral Procession / Supernatural Hunt |
-| **First Recorded** | Medieval period (11th-12th century) |
-| **Primary Region** | Europe (widespread) |
-| **Status** | Traditional folklore |
+| **Category** | MYTHOLOGICAL_CREATURE |
+| **Subcategory** | Ghostly nocturnal hunting host |
+| **First recorded** | 1127 |
+| **Primary range** | The Wild Hunt motif spans most of northern, central, and parts of southern Europe, with distinct regional families in Germanic-speaking lands, Scandinavia, the British Isles, France, and Iberia |
+| **Status** | historical |
 
 ---
-
 ## Overview
 
-The **Wild Hunt** is one of the most widespread and enduring supernatural phenomena in European folklore. It consists of a ghostly or supernatural hunting party that rides through the night sky or across wild lands, led by a mythological or legendary figure, accompanied by spectral hounds and riders, and heralded by thunder, storms, and supernatural weather.
-
-The hunt appears across Germanic, Scandinavian, Celtic, and broader European traditions, with regional variations in the leader's identity and specific characteristics. The leader may be:
-- **Odin/Wodan** (Norse/Germanic pagan tradition)
-- **Herne the Hunter** (English folklore)
-- **King Arthur** (British legend)
-- **Gwyn ap Nudd** (Welsh otherworld king)
-- **The Devil** (Christianized versions)
-- **Local legendary figures** (cursed hunters, damned nobles)
-
-**Witnessing the Wild Hunt is an omen of catastrophe**—death, war, plague, or disaster. Those who encounter it risk being swept up into the eternal procession, cursed, or killed. The Hunt typically rides during winter nights, especially between Christmas and Epiphany (the Yule season), and during violent storms.
-
-The Wild Hunt represents the chaotic, dangerous forces of the supernatural breaking into the mortal world, the dead riding among the living, and the thin boundary between worlds during liminal times.
+The Wild Hunt is a recurring motif of European folklore in which a spectral or supernatural hunting party — riders, hounds, and sometimes the recently dead or unbaptised souls — passes overhead at night, often accompanied by storm winds, thunder, and the cries of dogs. The motif is best attested in Germanic and Scandinavian areas under names such as Wilde Jagd, Wütendes Heer, and Oskoreia, but cognate traditions appear across France (the Mesnée d'Hellequin), England (Herla's host, the Cŵn Annwn in Wales), and Iberia (the Estantigua and Galician Santa Compaña). The leader varies regionally and across time: Germanic and Scandinavian sources often place Wodan/Odin at the head; medieval English sources name King Herla and, later, Herne the Hunter; female leaders include Holda, Perchta, Diana, and Frau Holle; King Arthur appears in some British versions. The earliest detailed description in writing is in the Peterborough Chronicle entry for the year 1127, which describes black, monstrous huntsmen riding through the deer park of Peterborough Abbey for nine weeks. The Wild Hunt was systematised as an academic concept by Jacob Grimm in his Deutsche Mythologie (1835), and has since been studied at length by scholars including Otto Höfler, Carlo Ginzburg, the French medievalist Lecouteux, and Ronald Hutton, who connect it to ancient warrior-band cults, ecstatic-seeress traditions, and the night-flying witches of the early-modern witch trials.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| Wilde Jagd | German / Germany |  |
+| Wütendes Heer | German / Germany | Furious Host |
+| Oskoreia | Norwegian / Norway | Often interpreted as 'Asgard Ride' |
+| Mesnée d'Hellequin | Old French / Northern France |  |
+| Herlaþing | Old English / England | Herla's Assembly / Host |
+| Estantigua | Spanish / Iberian Peninsula |  |
+| Santa Compaña | Galician / Galicia, Spain |  |
+| Cŵn Annwn | Welsh / Wales | Hounds of Annwn — the Welsh hellhound counterpart |
 
-The Wild Hunt appears across Europe with numerous regional names:
+## Etymology
 
-### Germanic Traditions
-
-| Name | Language | Meaning |
-|------|----------|---------|
-| Wilde Jagd | German | Wild Hunt |
-| Wütendes Heer | German | Furious/Raging Host |
-| Wildes Heer | German | Wild Host |
-
-### Scandinavian Traditions
-
-| Name | Language | Meaning |
-|------|----------|---------|
-| Oskorei | Norwegian | Frightening/Terrible Ride |
-| Åsgårdsreien | Norwegian | Asgard's Ride |
-| Odens Jakt | Swedish | Odin's Hunt |
-
-### British & Celtic Traditions
-
-| Name | Language | Meaning |
-|------|----------|---------|
-| Herlathing | Old English | Herla's Assembly |
-| Gabriel's Hounds | English | Christianized version |
-| Cŵn Annwn | Welsh | Hounds of Annwn (Otherworld) |
-| The Gabriel Ratchets | English | Spectral hounds |
-
-### French Traditions
-
-| Name | Language | Meaning |
-|------|----------|---------|
-| Chasse Fantastique | French | Phantom/Fantastic Hunt |
-| Chasse Hellequin | French | Hellequin's Hunt |
+- **Origin**: The English term 'Wild Hunt' is a calque of the German 'Wilde Jagd', popularised in academic use by Jacob Grimm's Deutsche Mythologie (1835).
+- **Meaning**: 'Wild' in the sense of untamed and supernatural; 'Hunt' / 'Jagd' / 'Heer' (host, army) referring to the spectral company of riders and hounds.
+- **First use**: 1835 in Grimm's Deutsche Mythologie as a unified scholarly term; earlier vernacular forms (Wilde Jagd, Mesnée d'Hellequin, Herlaþing) attested for centuries before.
 
 ---
+## Related Phenomena
 
-## Classification
-
-### Taxonomy
-```
-Category: GHOST / ENTITY_SPIRIT
-├── Type: Spectral Procession
-├── Subtype: Supernatural Hunt
-└── Variant: Pan-European
-```
-
-### Related Phenomena
-
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [Night Marchers](/nightmarchers) | Similar | Hawaiian spectral warrior procession |
-| [Ghosts](/ghosts) | Category | Broader spirit category |
-| [Phantom Ships](/phantom-ships) | Related | Spectral processions at sea |
+- [Cŵn Annwn](../cwn-annwn/) — _regional_variant_: Welsh spectral hounds of Annwn, often included in the wider Wild Hunt complex
+- [Santa Compaña](../santa-compana/) — _regional_variant_: Galician procession of the dead
+- [Perchta](../perchta/) — _related_: Alpine female figure who in some traditions leads the Hunt
+- [Frau Holda / Holle](../frau-holda/) — _related_: Germanic figure sometimes given as Hunt-leader
+- [Herne the Hunter](../herne-the-hunter/) — _related_: Windsor Forest spectral huntsman drawn into the Wild Hunt complex
+- [Benandanti](../benandanti/) — _related_: Friulian 'good walkers' studied by Carlo Ginzburg, whose night-flights connect to Wild Hunt mythology
 
 ---
+## Physical Description
 
-## Characteristics
+- **Coloration**: dark or shadowy riders, black hounds, occasional pale/white horses
+- **Morphology**: A moving, airborne or near-ground troop rather than a single creature; occasionally seen close to the ground, often heard but not seen.
 
-### Manifestation
+### Features
 
-**Visual Appearance**:
-- **Spectral riders** on ghostly horses, often larger than life
-- **Ghostly hounds** - white with red ears (Celtic) or black with glowing eyes
-- **Leader** - varies by region, often crowned or horned
-- **Supernatural weather** - storms, thunder, lightning
-- **Torches or flames** - burning eyes, fire
-- **Weapons** - spears, bows, swords
+| Feature | Description | Frequency |
+|---|---|---|
+| Spectral riders | A troop of supernatural horsemen, often described as gigantic, black, or shadow-like | always |
+| Hounds | Accompanied by spectral dogs whose baying announces the Hunt | always |
+| Stormwind / thunder | Heralded by violent winds, storms, or sudden thunder; in some traditions identified with the storm itself | common |
+| Named leader | A regionally-specific leader figure (Wodan, Holda, Perchta, Herla, Herne, Diana, Arthur) at the head of the host | common |
+| The dead | In many regional forms (Mesnée d'Hellequin, Santa Compaña), the host is composed of the recently dead, unbaptised souls, or sinners | common |
 
-**Auditory Signs**:
-- **Hunting horns** blowing
-- **Hounds baying** and howling
-- **Thunder** and wind
-- **Hoofbeats** in the sky
-- **Shouting** of riders
-- **Unearthly cries**
+## Reported Abilities
 
-**Other Signs**:
-- Violent storms
-- Sudden temperature drops
-- Animals terrified
-- Sense of dread
-- Sky darkening
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Aerial / airborne movement | The Hunt typically rides through the sky or at treetop level | always | folklore |
+| Storm-summoning | Associated with sudden storms, gales, or thunder | common | folklore |
+| Death-omen | Witnessing or being caught by the Hunt is widely held to portend war, plague, or the witness's own death | common | folklore |
+| Abduction / sweeping up of mortals | Mortals foolish enough to mock or imitate the Hunt are sometimes carried off; pious or quiet witnesses may be spared | occasional | folklore |
 
-### Supernatural Abilities
+## Behavior
 
-| Ability | Description |
-|---------|-------------|
-| **Sky riding** | Rides through the air across the heavens |
-| **Death omen** | Seeing it portends death, war, disaster |
-| **Abduction** | Can sweep bystanders into eternal hunt |
-| **Cursing** | Punishes those who interfere or mock |
-| **Soul hunting** | May hunt souls of damned or recently dead |
-
-### Behavioral Patterns
-
-- **Timing**: Winter nights, especially Christmas to Epiphany (Yule season)
-- **Weather**: Stormy, violent weather; thunder and lightning
-- **Routes**: Through the sky, across wild lands, ancient paths
-- **Purpose**: Varies - hunting souls, otherworld procession, supernatural chase
-- **Frequency**: Most active during liminal times (winter solstice, between years)
-
-**Locations**:
-- Wild forests
-- Ancient roads and paths
-- Storm clouds
-- Mountainous regions
-- Wilderness areas
+- **Activity**: nocturnal
+- **Disposition**: variable
+- **Social structure**: pack
+- **Habitat**: open sky over forests and moors, old roads and trackways, wild uplands and woodland, winter landscapes
+- **Diet**: Not applicable (spectral)
 
 ---
+## Distribution
 
-## Regional Variations
+The Wild Hunt motif spans most of northern, central, and parts of southern Europe, with distinct regional families in Germanic-speaking lands, Scandinavia, the British Isles, France, and Iberia.
 
-### Norse/Germanic Tradition
+### Hotspots
 
-**Leader**: Odin/Wodan (chief god of Norse pantheon)
-
-**Characteristics**:
-- Associated with Yule (winter solstice)
-- Accompanied by Valkyries
-- Einherjar (fallen warriors) ride with him
-- Hunting supernatural prey or gathering souls
-- Most ancient, pre-Christian version
-
-**Cultural Context**: Originally part of Odin worship and Norse paganism
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| Peterborough Abbey deer park | Peterborough, England, United Kingdom |  | 1127 |
+| Harz Mountains | Lower Saxony / Saxony-Anhalt, Germany |  | Medieval to modern |
+| Friuli | Friuli-Venezia Giulia, Italy |  | 16th–17th centuries |
 
 ---
-
-### English Tradition
-
-**Leader**: Herne the Hunter
-
-**Characteristics**:
-- Horned spectral hunter
-- Associated with Windsor Forest
-- Wearing stag antlers
-- Possibly based on historical figure
-- Rides with ghostly pack
-
-**Literary Source**: Shakespeare's *The Merry Wives of Windsor* (1597)
-
-**Alternative Leader**: King Arthur in some British traditions
-
----
-
-### Welsh Tradition
-
-**Leader**: Gwyn ap Nudd or Arawn (Otherworld kings)
-
-**Characteristics**:
-- **Cŵn Annwn** (Hounds of Annwn) - white hounds with red ears
-- Connection to otherworld/Annwn
-- Rides at Celtic festivals
-- Hunting souls of the dead
-
-**Cultural Context**: Celtic otherworld beliefs
-
----
-
-### German Tradition
-
-**Leader**: Originally Wodan, later Christianized to Devil
-
-**Characteristics**:
-- **Wilde Jagd** or **Wütendes Heer**
-- Heavily Christianized over time
-- Leader became Devil or damned souls
-- Punishment for sins in Christian versions
-
-**Transformation**: Pagan → Christian demonization
-
----
-
-### French Tradition
-
-**Leader**: Hellequin or local figures
-
-**Characteristics**:
-- **Chasse Fantastique**
-- Medieval literary traditions
-- Connection to damned souls
-- Regional variations
-
----
-
 ## Historical Timeline
 
-### Pre-Christian Origins
+| Date | Event | Significance |
+|---|---|---|
+| 1127 | The Peterborough Chronicle records 'huntsmen black, huge, and hideous' riding for nine weeks through Peterborough Abbey's deer park | Earliest detailed written account of a Wild Hunt in English-language sources |
+| 1190 | Walter Map's De nugis curialium gives the legend of King Herla and his eternally riding host | Anchors the English/French 'Herlaþing'/'Mesnée d'Hellequin' line |
+| 1835 | Jacob Grimm publishes Deutsche Mythologie, systematising the 'Wilde Jagd' as a single scholarly category | Foundational academic treatment |
+| 1934 | Otto Höfler's Kultische Geheimbünde der Germanen interprets the Wild Hunt as a vestige of warrior-band cults of Wodan | Major (and now controversial) early-20th-century scholarly framing |
+| 1966 | Carlo Ginzburg's I benandanti documents Friulian night-flight beliefs that converge with Wild Hunt motifs | Reframes the Hunt within the long history of European ecstatic religion and witch trials |
+| 1989 | Carlo Ginzburg's Storia notturna (Ecstasies) develops the connection between Wild Hunt, processions of the dead, and witches' Sabbath across Europe | Major comparative-history synthesis |
+| 1999 | Lecouteux's comparative work on phantom armies of the night collects and analyses Wild Hunt material across medieval Europe | Standard modern reference work on the motif |
 
-**Pagan Roots**:
-- Odin's Hunt in Norse mythology
-- Celtic otherworld processions
-- Germanic Wodan traditions
-- Part of pre-Christian spiritual worldview
+---
+## Notable Sightings
+
+### Peterborough Abbey Wild Hunt (1127) ⭐
+> **Date**: 1127-01-01  
+> **Location**: Peterborough Abbey and deer park  
+The Peterborough Chronicle describes huge, black, hideous huntsmen with monstrous hounds riding through the abbey's deer park night after night for nine weeks following the appointment of an unpopular abbot. Many monks are recorded as having witnessed the host.
+**Credibility**: low — Foundational text for English-language Wild Hunt scholarship.
+**Sources**: Peterborough Chronicle; Wikipedia, 'Wild Hunt'
 
 ---
 
-### Medieval Period (11th-15th centuries)
 
-**Written Documentation**:
-| Date | Event | Source |
-|------|-------|--------|
-| 11th-12th c. | First written accounts | Ordericus Vitalis, medieval chroniclers |
-| Medieval | Christianization begins | Odin → Devil |
-| 13th-15th c. | Spread of Christianized versions | Medieval Christian texts |
+## Evidence
 
-**Transformation**: Pagan supernatural hunt → Christian demonic procession
+### Documentary
 
----
-
-### Early Modern Period (16th-17th centuries)
-
-**Witch Trial Era**:
-- Wild Hunt sometimes linked to witches' gatherings
-- Further demonization
-- Folklore persists despite Christian overlay
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Peterborough Chronicle (1127 entry) | 1127 | Monastic chronicle entry describing a spectral hunt at Peterborough Abbey for nine weeks following the appointment of Abbot Henry of Poitou. | unverified |
+| Grimm, Deutsche Mythologie (1835) | 1835 | Jacob Grimm's foundational systematisation of the 'Wilde Jagd' across Germanic folklore. | unverified |
 
 ---
+## Theories & Explanations
 
-### 19th Century
+### Paranormal / Cryptozoological
 
-**Romantic Revival**:
-- Folklore collectors (Grimm Brothers, etc.) document regional variations
-- Literary interest in old legends
-- Scholarly study begins
+**Procession of the dead** _(Folk traditions across Germanic, Romance, and Celtic Europe, Lecouteux)_
 
----
+The Hunt is the visible passage of the souls of the dead, the unbaptised, or the unshriven through the world of the living, often led by a god or hero.
 
-### Modern Era (20th-21st centuries)
+**Ride of a god (Wodan / Odin)** _(Germanic folk tradition, Otto Höfler (with reservations now applied to his thesis))_
 
-**Fantasy Literature & Games**:
-- Becomes staple of fantasy fiction
-- Video games (The Witcher, etc.)
-- Neopagan revival
-- Cultural symbol
+The Hunt is led by Wodan/Odin, gathering the slain and riding the storm.
 
----
+### Scientific
 
-## Dangers & Omens
+**Cultural memory of warrior-band rites** _(Otto Höfler, Later refinements by Ronald Hutton and Lecouteux)_
 
-### Primary Dangers
+The Hunt is a folkloric afterimage of pre-Christian masked, ecstatic warrior-band rites; living masked processions (Krampus, Perchten) preserve a thinned echo.
 
-| Danger | Description | Severity |
-|--------|-------------|----------|
-| **Death omen** | Seeing the Hunt portends death, war, plague | High |
-| **Abduction** | Being swept into the eternal hunt | Critical |
-| **Curse** | Mocking or interfering brings punishment | High |
-| **Madness** | Terror of witnessing may cause insanity | Medium |
+**Convergent meteorological folklore** _(General folklorist consensus)_
 
-### Protection
+Sky-borne Hunt imagery is folkloric explanation for nocturnal storms, low-flying flocks of geese or swans, and stags or hounds disturbed by winter weather.
 
-Traditional folklore offers little protection:
-- **Hide indoors** when you hear the Hunt
-- **Do not look** at the procession
-- **Do not speak** or call out
-- **Lie flat** on the ground if caught outside
-- **Show respect** - never mock or interfere
+### Skeptical
 
-**Note**: Unlike some supernatural beings, the Wild Hunt is largely unstoppable and immune to most protective measures.
+**Composite literary motif** _(Ronald Hutton)_
 
----
+There is no single 'Wild Hunt' phenomenon; rather, folklorists from Grimm onward have braided together regionally distinct motifs (Wodan's hunt, Herla's host, the procession of the dead, the Mesnée d'Hellequin) into one academic category.
 
-## Cultural Significance
 
-### Pagan Origins
+## Popular Culture
 
-**Pre-Christian Beliefs**:
-- Odin's supernatural power
-- Thin boundary between worlds
-- Winter as time of spirits
-- Ancestor veneration
+**Literature**: Der wilde Jäger ('The Wild Huntsman') — Gottfried August Bürger (1786); Sir Walter Scott — translation/adaptation of Bürger as 'The Wild Huntsman'; The Witcher series — Andrzej Sapkowski (1990s onward); Phantom Armies of the Night — Lecouteux (English ed. 2011); Deutsche Mythologie — Jacob Grimm (1835)
+
+**Film / TV**: The Witcher (Netflix, 2019–) — major Wild Hunt arc adapted from Sapkowski
+
+**Games**: The Witcher 3: Wild Hunt (CD Projekt RED, 2015); Various tabletop RPGs (Pathfinder, D&D regional supplements)
+
+**Music**: Wagner — Romantic-era Wild Hunt imagery; Numerous folk metal and pagan-folk ensembles (Faun, Heilung, Eluveitie) draw on Wild Hunt imagery
+
+**Other**: Alpine Krampus and Perchten runs reinterpreted as living echoes of the Hunt; Modern Heathen and Pagan Yule rites
 
 ---
+## Research
 
-### Christian Transformation
+### Researchers
 
-**Christianization Process**:
-- Odin → Devil
-- Supernatural hunt → punishment of damned
-- Pagan gods → demons
-- Cultural memory preserved in demonized form
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Jacob Grimm | Philologist; University of Göttingen / Berlin | Systematised the Wild Hunt as 'Wilde Jagd' in Deutsche Mythologie (1835) | 1835 |
+| Otto Höfler | University of Vienna | Interpreted the Hunt as a vestige of Germanic warrior-band cults of Wodan (1934) | 1930s–1970s |
+| Carlo Ginzburg | UCLA / Scuola Normale Superiore di Pisa | Documented Friulian Benandanti and connected Wild Hunt to the witches' Sabbath complex | 1966–present |
+| Lecouteux | Sorbonne / Paris-Sorbonne University | Comparative study of Wild Hunt traditions across medieval Europe | 1980s–present |
+| Ronald Hutton | University of Bristol | Critical reassessment of the Wild Hunt's place in pagan-survival narratives | 1990s–present |
 
----
-
-### Symbolism
-
-The Wild Hunt represents:
-- **Chaos and disorder** breaking into ordered world
-- **Death** riding among the living
-- **Liminal times** (winter, between years)
-- **Nature's power** - storms, wild places
-- **The otherworld** intruding on mortal realm
-- **Social upheaval** - omens of war and disaster
+Continued comparative folklore work on regional Wild Hunt variants, on its overlap with witch-trial mythology, and on its reception in modern popular and Pagan culture.
 
 ---
+## Sources
 
-### Modern Influence
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
 
-**Fantasy Literature**:
-- The Witcher series
-- American Gods
-- The Dresden Files
-- Countless fantasy novels
 
-**Video Games**:
-- The Witcher game series
-- World of Warcraft
-- Various fantasy RPGs
+## How to Report a Sighting
 
-**Other Media**:
-- Folk metal and pagan metal music
-- TV series (Supernatural, etc.)
-- Neopagan traditions
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
 
 ---
-
-## Literary & Artistic Depictions
-
-### Medieval Literature
-
-- Medieval chronicles (Ordericus Vitalis, etc.)
-- *Sir Gawain and the Green Knight*
-- Various medieval accounts
-
-### Shakespeare
-
-- *The Merry Wives of Windsor* (Herne the Hunter)
-
-### Modern Literature
-
-- Too numerous to list - staple of fantasy genre
-- Folk horror literature
-- Nordic noir references
-
----
-
-## Research & Scholarship
-
-### Key Scholars
-
-| Name | Contribution |
-|------|--------------|
-| Jacob & Wilhelm Grimm | Documented German folklore traditions (19th c.) |
-| H.R. Ellis Davidson | Germanic mythology scholarship (20th c.) |
-| Ronald Hutton | Modern pagan traditions and folklore studies |
-| Claude Lecouteux | Medieval folklore and supernatural beliefs |
-
-### Academic Focus
-
-- **Folklore studies**: Comparative European folklore
-- **Medieval history**: Christianization of pagan beliefs
-- **Religious studies**: Pagan-Christian transformation
-- **Mythology**: Norse and Germanic mythology
-- **Cultural studies**: Cultural memory and tradition
-
----
-
-## API Reference
-
-Machine-readable data is available in [`api.json`](api.json).
-
-### Direct Access
-
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/wild-hunt/main/api.json
-```
-
----
-
-## Sources & References
-
-See [SOURCES.md](SOURCES.md) for complete bibliography.
-
-### Essential Reading
-
-- Grimm, J. (1835). *Deutsche Mythologie*
-- Davidson, H.R.E. (1964). *Gods and Myths of Northern Europe*
-- Hutton, R. (1991). *The Pagan Religions of the Ancient British Isles*
-
----
-
-## Changelog
-
-| Version | Date | Changes |
-|---------|------|---------|
-| 1.0.0 | 2026-01-14 | Initial release |
-
----
-
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-*"The Hunt rides on"*
-
-[Suggest Correction](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
